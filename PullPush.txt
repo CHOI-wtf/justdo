@@ -1,1 +1,2 @@
 Pull & Push test
+sm login add
